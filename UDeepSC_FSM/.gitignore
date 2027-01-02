@@ -1,0 +1,4 @@
+/weights/
+/logs/
+__pycache__/
+*.py[cod]
